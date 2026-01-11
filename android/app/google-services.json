@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1002187103116",
+    "project_id": "vego-9f86a",
+    "storage_bucket": "vego-9f86a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002187103116:android:50c2c6e4026da64d9714a9",
+        "android_client_info": {
+          "package_name": "com.example.freshvegapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1002187103116-epu3rpjf4ug4e38d5g5f467vmq5ppqti.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.freshvegapp",
+            "certificate_hash": "13ba5cd63d2ba8478683c3c11982012e5d656da9"
+          }
+        },
+        {
+          "client_id": "1002187103116-i3us6rh0c2vtlf55tk7a5ephd039gh88.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCma3ZYKK_ceAS1w3J_FI-E4f6ma_OT2w0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1002187103116-i3us6rh0c2vtlf55tk7a5ephd039gh88.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1002187103116-tafvsuhpm0bb3ld421pq1ifo7iq56hn5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.freshvegapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
