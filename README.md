@@ -1,4 +1,4 @@
-# freshvegapp
+# vego
 
 A new Flutter project.
 
